@@ -90,20 +90,3 @@ pnpm dev
 Visit [http://localhost:3000](http://localhost:3000) to see your app.
 
 ## Features
-
-This template comes with:
-- Next.js 15 App Router
-- CDP React components for authentication and wallet management
-- Example transaction components for Base Sepolia (EVM) and Solana Devnet
-- Support for EVM EOA, EVM Smart Accounts, and Solana account types
-- Built-in TypeScript support
-- ESLint with Next.js configuration
-- Viem for type-safe Ethereum interactions
-- Optional Onramp API integration (EVM and Solana)
-
-## Learn More
-
-- [CDP Documentation](https://docs.cloud.coinbase.com/cdp/docs)
-- [CDP React Documentation](https://docs.cloud.coinbase.com/cdp/docs/react-components)
-- [CDP Portal](https://portal.cdp.coinbase.com)
-- [Vite Documentation](https://vitejs.dev)

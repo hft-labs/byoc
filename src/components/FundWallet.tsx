@@ -8,8 +8,8 @@ import { getBuyOptions, createBuyQuote } from "@/lib/onramp-api";
  *
  * @param props - The props for the FundWallet component
  * @param props.onSuccess - The callback function to call when the onramp purchase is successful
- * @param props.network - The network to use for the onramp (e.g., "base", "solana")
- * @param props.cryptoCurrency - The crypto currency to purchase (e.g., "eth", "sol")
+ * @param props.network - The network to use for the onramp (e.g., "base")
+ * @param props.cryptoCurrency - The crypto currency to purchase (e.g., "eth")
  * @param props.destinationAddress - The wallet address to send funds to
  * @returns The FundWallet component
  */

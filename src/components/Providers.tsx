@@ -14,26 +14,16 @@ const ethereumAccountType = process.env.NEXT_PUBLIC_CDP_CREATE_ETHEREUM_ACCOUNT_
     : "eoa"
   : undefined;
 
-const solanaAccountType = process.env.NEXT_PUBLIC_CDP_CREATE_SOLANA_ACCOUNT
-  ? process.env.NEXT_PUBLIC_CDP_CREATE_SOLANA_ACCOUNT === "true"
-  : undefined;
-
-if (!ethereumAccountType && !solanaAccountType) {
-  throw new Error(
-    "Either NEXT_PUBLIC_CDP_CREATE_ETHEREUM_ACCOUNT_TYPE or NEXT_PUBLIC_CDP_CREATE_SOLANA_ACCOUNT must be defined",
-  );
+if (!ethereumAccountType) {
+  throw new Error("NEXT_PUBLIC_CDP_CREATE_ETHEREUM_ACCOUNT_TYPE must be defined");
 }
+
 
 const CDP_CONFIG = {
   projectId: process.env.NEXT_PUBLIC_CDP_PROJECT_ID ?? "",
   ...(ethereumAccountType && {
     ethereum: {
       createOnLogin: ethereumAccountType,
-    },
-  }),
-  ...(solanaAccountType && {
-    solana: {
-      createOnLogin: solanaAccountType,
     },
   }),
   appName: "CDP Next.js StarterKit",

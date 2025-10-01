@@ -19,7 +19,6 @@
     "@coinbase/cdp-hooks": "latest",
     "@coinbase/cdp-core": "latest",
     "viem": "^2.8.6",
-    "@solana/web3.js": "^1.98.4",
     "buffer": "^6.0.3",
     "@coinbase/cdp-sdk": "latest"
   },

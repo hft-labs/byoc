@@ -16,8 +16,6 @@ interface Props {
  */
 export default function UserBalance(props: Props) {
   const { balance, faucetUrl, faucetName } = props;
-  const isSolana = !!process.env.NEXT_PUBLIC_CDP_CREATE_SOLANA_ACCOUNT;
-
   return (
     <>
       <h2 className="card-title">Available balance</h2>
@@ -25,15 +23,15 @@ export default function UserBalance(props: Props) {
         {balance === undefined && <LoadingSkeleton as="span" className="loading--balance" />}
         {balance !== undefined && (
           <span className="flex-row-container">
-            <img src={isSolana ? "/sol.svg" : "/eth.svg"} alt="" className="balance-icon" />
+            <img src={"/eth.svg"} alt="" className="balance-icon" />
             <span>{balance}</span>
-            <span className="sr-only">{isSolana ? "Solana" : "Ethereum"}</span>
+            <span className="sr-only">Ethereum</span>
           </span>
         )}
       </p>
       {faucetUrl && faucetName && (
         <p>
-          Get testnet {isSolana ? "SOL" : "ETH"} from{" "}
+          Get testnet ETH from{" "}
           <a href={faucetUrl} target="_blank" rel="noopener noreferrer">
             {faucetName}
           </a>
